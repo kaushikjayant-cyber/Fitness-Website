@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitPro - Transform Your Body</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-dumbbell"></i>
+                <span>FitPro</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#fitness" class="nav-link">Fitness</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#shop" class="nav-link">Shop</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#cart" class="nav-link cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Transform Your Body</h1>
+                <p class="hero-subtitle">Unlock your potential with expert fitness guidance and premium supplements</p>
+                <div class="hero-buttons">
+                    <a href="#fitness" class="btn btn-primary">Start Training</a>
+                    <a href="#shop" class="btn btn-secondary">Shop Now</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-graphic">
+                    <i class="fas fa-dumbbell"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="featured-categories">
+        <div class="container">
+            <h2 class="section-title">Explore Our Services</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>Workout Plans</h3>
+                    <p>Customized training programs for all fitness levels</p>
+                    <a href="#fitness" class="category-link">Explore Plans →</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>Diet Plans</h3>
+                    <p>Nutrition guides tailored to your goals</p>
+                    <a href="#fitness" class="category-link">View Diets →</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3>Supplements</h3>
+                    <p>Premium quality products for optimal performance</p>
+                    <a href="#shop" class="category-link">Shop Now →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Success Stories</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"FitPro transformed my fitness journey. The workout plans are amazing and the supplements really work!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>John Smith</h4>
+                            <p>Lost 30 lbs in 3 months</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The diet plans helped me achieve my fitness goals faster than I ever imagined. Highly recommended!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Gained 15 lbs of muscle</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Best fitness platform I've used. The combination of workouts and supplements is unbeatable."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Mike Davis</h4>
+                            <p>Achieved dream physique</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fitness Learning Section -->
+    <section id="fitness" class="fitness-section">
+        <div class="container">
+            <h2 class="section-title">Fitness Learning Center</h2>
+            
+            <!-- Workout Categories -->
+            <div class="fitness-categories">
+                <h3>Workout Categories</h3>
+                <div class="workout-grid">
+                    <div class="workout-card">
+                        <div class="workout-image">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <h4>Strength Training</h4>
+                        <p>Build muscle and increase power with structured strength programs</p>
+                        <button class="btn btn-outline">View Plans</button>
+                    </div>
+                    <div class="workout-card">
+                        <div class="workout-image">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h4>Cardio</h4>
+                        <p>Improve endurance and burn calories with effective cardio workouts</p>
+                        <button class="btn btn-outline">View Plans</button>
+                    </div>
+                    <div class="workout-card">
+                        <div class="workout-image">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <h4>Fat Loss</h4>
+                        <p>Targeted workouts designed to maximize fat burning</p>
+                        <button class="btn btn-outline">View Plans</button>
+                    </div>
+                    <div class="workout-card">
+                        <div class="workout-image">
+                            <i class="fas fa-muscle"></i>
+                        </div>
+                        <h4>Muscle Gain</h4>
+                        <p>Specialized programs for lean muscle development</p>
+                        <button class="btn btn-outline">View Plans</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Diet Plans -->
+            <div class="diet-plans">
+                <h3>Diet Plans</h3>
+                <div class="diet-grid">
+                    <div class="diet-card">
+                        <div class="diet-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h4>Vegetarian Plan</h4>
+                        <p>Plant-based nutrition for optimal health and performance</p>
+                        <ul>
+                            <li>High protein vegetarian meals</li>
+                            <li>Balanced macros</li>
+                            <li>Weekly meal prep guides</li>
+                        </ul>
+                        <button class="btn btn-outline">Learn More</button>
+                    </div>
+                    <div class="diet-card">
+                        <div class="diet-icon">
+                            <i class="fas fa-drumstick-bite"></i>
+                        </div>
+                        <h4>High Protein Plan</h4>
+                        <p>Protein-rich diet for muscle growth and recovery</p>
+                        <ul>
+                            <li>Lean protein sources</li>
+                            <li>Optimal macro ratios</li>
+                            <li>Supplement integration</li>
+                        </ul>
+                        <button class="btn btn-outline">Learn More</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tips & Blogs -->
+            <div class="tips-section">
+                <h3>Fitness Tips & Articles</h3>
+                <div class="tips-grid">
+                    <article class="tip-card">
+                        <h4>5 Common Workout Mistakes</h4>
+                        <p>Learn how to avoid these common errors that can hinder your progress...</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </article>
+                    <article class="tip-card">
+                        <h4>Pre-Workout Nutrition Guide</h4>
+                        <p>Discover what to eat before your workout for maximum performance...</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </article>
+                    <article class="tip-card">
+                        <h4>Recovery: The Key to Growth</h4>
+                        <p>Understanding the importance of rest and recovery in fitness...</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section id="shop" class="shop-section">
+        <div class="container">
+            <h2 class="section-title">Premium Supplements</h2>
+            
+            <!-- Filter Options -->
+            <div class="filter-options">
+                <button class="filter-btn active" data-category="all">All Products</button>
+                <button class="filter-btn" data-category="protein">Protein</button>
+                <button class="filter-btn" data-category="creatine">Creatine</button>
+                <button class="filter-btn" data-category="vitamins">Vitamins</button>
+                <button class="filter-btn" data-category="pre-workout">Pre-Workout</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid">
+                <div class="product-card" data-category="protein">
+                    <div class="product-image">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <div class="product-info">
+                        <h4>Whey Protein Premium</h4>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5</span>
+                        </div>
+                        <p class="product-price">$49.99</p>
+                        <button class="btn btn-primary add-to-cart" data-product="Whey Protein Premium" data-price="49.99">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="creatine">
+                    <div class="product-image">
+                        <i class="fas fa-capsules"></i>
+                    </div>
+                    <div class="product-info">
+                        <h4>Creatine Monohydrate</h4>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                        <p class="product-price">$29.99</p>
+                        <button class="btn btn-primary add-to-cart" data-product="Creatine Monohydrate" data-price="29.99">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="vitamins">
+                    <div class="product-image">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <div class="product-info">
+                        <h4>Multivitamin Complex</h4>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.0</span>
+                        </div>
+                        <p class="product-price">$24.99</p>
+                        <button class="btn btn-primary add-to-cart" data-product="Multivitamin Complex" data-price="24.99">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pre-workout">
+                    <div class="product-image">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="product-info">
+                        <h4>Pre-Workout Extreme</h4>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.7</span>
+                        </div>
+                        <p class="product-price">$39.99</p>
+                        <button class="btn btn-primary add-to-cart" data-product="Pre-Workout Extreme" data-price="39.99">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="protein">
+                    <div class="product-image">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <div class="product-info">
+                        <h4>Plant-Based Protein</h4>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.2</span>
+                        </div>
+                        <p class="product-price">$44.99</p>
+                        <button class="btn btn-primary add-to-cart" data-product="Plant-Based Protein" data-price="44.99">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="vitamins">
+                    <div class="product-image">
+                        <i class="fas fa-tablets"></i>
+                    </div>
+                    <div class="product-info">
+                        <h4>Vitamin D3 + K2</h4>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                        </div>
+                        <p class="product-price">$19.99</p>
+                        <button class="btn btn-primary add-to-cart" data-product="Vitamin D3 + K2" data-price="19.99">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Shopping Cart</h3>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="cart-items" class="cart-items">
+                    <!-- Cart items will be dynamically added here -->
+                </div>
+                <div class="cart-total">
+                    <h4>Total: $<span id="cart-total">0.00</span></h4>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary">Checkout</button>
+                <button class="btn btn-outline clear-cart">Clear Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About FitPro</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your Journey to Fitness Excellence</h3>
+                    <p>At FitPro, we believe that everyone deserves to achieve their fitness goals. Founded by fitness enthusiasts and nutrition experts, our mission is to provide you with the tools, knowledge, and premium products needed to transform your body and elevate your health.</p>
+                    <p>We combine cutting-edge workout science with high-quality supplements to create a comprehensive fitness ecosystem that supports your journey every step of the way.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h4>10,000+</h4>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat">
+                            <h4>500+</h4>
+                            <p>Workout Plans</p>
+                        </div>
+                        <div class="stat">
+                            <h4>50+</h4>
+                            <p>Premium Products</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-graphic">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Connect With Us</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@fitpro.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+1 (555) 123-4567</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Fitness Street, Gym City, GC 12345</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>FitPro</span>
+                    </div>
+                    <p>Your trusted partner in fitness transformation</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#fitness">Fitness</a></li>
+                        <li><a href="#shop">Shop</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Personal Training</a></li>
+                        <li><a href="#">Nutrition Plans</a></li>
+                        <li><a href="#">Group Classes</a></li>
+                        <li><a href="#">Online Coaching</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FitPro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Loading Animation -->
+    <div class="loading-screen">
+        <div class="loader">
+            <i class="fas fa-dumbbell"></i>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
